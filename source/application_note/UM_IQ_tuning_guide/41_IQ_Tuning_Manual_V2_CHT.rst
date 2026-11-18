@@ -67,17 +67,7 @@ development process.
 
 **RealCam Pro** 無需額外的安裝程序。將交付軟件存放於電腦後，直接執行 **RealCam.exe** 即可啟動。
 
-第一次執行 **RealCam Pro** 時，系統會自動彈出註冊視窗，要求輸入 SW Key 以完成啟用：
-
-**步驟 1.** 於視窗中輸入Realtek技術支援人員的 Email Address
-
-**步驟 2.** 點選【Get Key】即可取得 SW Key，系統會將 Key 寄送至您的信箱；收到 Key 後貼上於啟用視窗，點選【Activate】即可完成啟用。此流程每台電腦僅需執行一次。
-
-若遇網路連線問題，可改用離線方式完成啟用：
-
-**步驟 1.** 點選【OK】即可跳過錯誤訊息
-
-**步驟 2.** 點選【Dump】即可產生 SW Key 檔案，將該檔案提供給Realtek支援人員；收到 SW Key 後貼上於啟用視窗，點選【Activate】即可完成啟用。此流程每台電腦僅需執行一次。
+點選【Dump】即可產生 SW Key 檔案，將該檔案提供給Realtek支援人員；收到 SW Key 後貼上於啟用視窗，點選【Activate】即可完成啟用。此流程每台電腦僅需執行一次。
 
 < RealCam Pro 註冊視窗 >
 
@@ -161,7 +151,7 @@ RealCam Pro 的 IQ 參數操作涉及多種方向與工具，以下表格說明�
 
 |image80|
 
-連線樣機後，點選主畫面工具列上的 \ **Vendor\\ISP Tuning Pro**\ 即可開啟圖像參數群組切換視窗與圖像調試視窗，可參閱 :ref:`3. 圖像調試步驟 <image-tuning-steps>` 進行。
+連線樣機後，點選主畫面工具列上的 \ **Analyze\\ISP Tuning Pro**\ 即可開啟圖像參數群組切換視窗與圖像調試視窗，可參閱 :ref:`3. 圖像調試步驟 <image-tuning-steps>` 進行。
 
 < 參數群組切換視窗 >
 
@@ -196,7 +186,7 @@ RealCam Pro 的 IQ 參數操作涉及多種方向與工具，以下表格說明�
 
 RAW Streaming 是將 Sensor 的 Bayer Data 直接輸出，略過 ISP 處理程序，可用來抓拍 RAW Data，藉此判斷 Sensor 的雜訊程度，或作為 BLC 校正的依據。
 
-操作方式是在 UVC 串流下，點選 **Vendor / RNR Calibration** 即可將 UVC streaming 切換為 Raw streaming。
+操作方式是在 UVC 串流下，點選 **Analyze / RNR Calibration** 即可將 UVC streaming 切換為 Raw streaming。
 
 < UVC Streaming 點選 RNR Calibration 功能 >
 
@@ -266,7 +256,7 @@ Complete IQ 包含多個 Partial IQ，可透過 SW API 切換。以預設設定�
 
 將 Complete IQ 的 ``.bin`` 參數檔燒錄至樣機，步驟如下：
 
-(1) 使用 **RealCam Pro** 連線樣機後，點選 \ **Vendor\\ISP Tuning Pro**\ 即可開啟圖像調試視窗；於視窗的功能表列點選 **FW\FW Manager**\ 即可開啟 **FW Manager** 視窗。
+(1) 使用 **RealCam Pro** 連線樣機後，點選 \ **Analyze\\ISP Tuning Pro**\ 即可開啟圖像調試視窗；於視窗的功能表列點選 **FW\FW Manager**\ 即可開啟 **FW Manager** 視窗。
 
 < Amebapro 2 的 IQ Table 導入步驟 - 1 >
 
@@ -339,7 +329,7 @@ Complete IQ 包含多個 Partial IQ，可透過 SW API 切換。以預設設定�
 
 - ``.bin``：可透過 :ref:`2.3 <upload-download>` 操作燒錄至樣機生效。
 
-介面操作均使用 **ISP Tuning Pro** 圖像調試視窗，請在 **RealCam Pro** 主畫面上點選 \ **Vendor\\ISP Tuning Pro**\ 即可開啟。
+介面操作均使用 **ISP Tuning Pro** 圖像調試視窗，請在 **RealCam Pro** 主畫面上點選 \ **Analyze\\ISP Tuning Pro**\ 即可開啟。
 
 |image94|
 
@@ -442,13 +432,13 @@ Complete IQ 包含多個 Partial IQ，可透過 SW API 切換。以預設設定�
 
 2) 將輸出切換為 Raw Data：
 
-點選 **Vendor / RNR Calibration** 即可將 UVC streaming 切換為 Raw streaming。
+點選 **Analyze / RNR Calibration** 即可將 UVC streaming 切換為 Raw streaming。
 
 < UVC Streaming 點選 RNR Calibration 功能 >
 
 |image99|
 
-3) 在 **RealCam Pro** 主畫面點選 **Vendor\RNR Calibration**，開啟 RNR Calibration 校正視窗後，點選【BLC Calibration】。
+3) 在 **RealCam Pro** 主畫面點選 **Analyze\RNR Calibration**，開啟 RNR Calibration 校正視窗後，點選【BLC Calibration】。
 
 < RNR Calibration 校正視窗 >
 
@@ -502,7 +492,7 @@ Complete IQ 包含多個 Partial IQ，可透過 SW API 切換。以預設設定�
    （色溫不是重點，但燈箱光源盡可能維持 300~400 Lux 左右）。
 
 2) 將 **RealCam Pro** 輸出設置為 Raw Data 輸出。
-   點選 **Vendor / RNR Calibration** 即可將 UVC streaming 切換為 Raw streaming。
+   點選 **Analyze / RNR Calibration** 即可將 UVC streaming 切換為 Raw streaming。
 
    < UVC Streaming 點選 RNR Calibration 功能 >
 
@@ -628,7 +618,7 @@ Complete IQ 包含多個 Partial IQ，可透過 SW API 切換。以預設設定�
 
     |image119|
 
-15) 將結果更新至 FW 中。先開啟 **Vendor** 中的 **ISP Tuning Pro**，將動態功能關閉。
+15) 將結果更新至 FW 中。先開啟 **Analyze** 中的 **ISP Tuning Pro**，將動態功能關閉。
 
     |image120|
 
@@ -652,7 +642,7 @@ Complete IQ 包含多個 Partial IQ，可透過 SW API 切換。以預設設定�
 
 17) 2DNR 校正完畢後，**RealCam Pro** 會在 Raw data 路徑下產生 ``2DNR_Result.txt``\ 。
 
-18) 將 2DNR 結果更新至 FW 中。先開啟 **Vendor** 中的 **ISP Tuning Pro**，將動態功能關閉。
+18) 將 2DNR 結果更新至 FW 中。先開啟 **Analyze** 中的 **ISP Tuning Pro**，將動態功能關閉。
 
     |image125|
 
@@ -682,7 +672,7 @@ Complete IQ 包含多個 Partial IQ，可透過 SW API 切換。以預設設定�
    - **光源均勻方式**：可使用 DNP 光源燈箱、Optical Diffuser、或乳白色壓克力板作為 Diffuser 覆蓋鏡頭，並對準光源以確保均勻度
    - **光源色溫**：建議使用 D65 或 D50
 
-2) 使用 **RealCam Pro** 連線樣機出圖後，點選 **Vendor** 中的 **ISP Tuning Pro** 開啟圖像調試視窗。
+2) 使用 **RealCam Pro** 連線樣機出圖後，點選 **Analyze** 中的 **ISP Tuning Pro** 開啟圖像調試視窗。
 
    |image130|
 
@@ -767,7 +757,7 @@ Complete IQ 包含多個 Partial IQ，可透過 SW API 切換。以預設設定�
 2.5.4 AWB 校正
 """""""""""""""
 
-1) 準備多色燈箱與灰卡，並使用 **RealCam Pro** 連線樣機，對著灰卡出圖後，點選【Vendor】中的【ISP Tuning Pro】開啟圖像調試視窗。
+1) 準備多色燈箱與灰卡，並使用 **RealCam Pro** 連線樣機，對著灰卡出圖後，點選【Analyze】中的【ISP Tuning Pro】開啟圖像調試視窗。
 
    |image136|
 
@@ -836,7 +826,7 @@ Complete IQ 包含多個 Partial IQ，可透過 SW API 切換。以預設設定�
 2.5.5 CCM 校正
 """""""""""""""
 
-1) 開始校正 CCM 前，先點選【Vendor】內的【ISP Tuning Pro】進入圖像調試視窗，確認【UV Color Tune】內各色溫、Gain 值下的校色參數是否已回到原點；若否，則點選【Reset】，再依序按下【Write】及【Update】，將參數還原至初始狀態。
+1) 開始校正 CCM 前，先點選【Analyze】內的【ISP Tuning Pro】進入圖像調試視窗，確認【UV Color Tune】內各色溫、Gain 值下的校色參數是否已回到原點；若否，則點選【Reset】，再依序按下【Write】及【Update】，將參數還原至初始狀態。
 
    |image145|
 
@@ -844,7 +834,7 @@ Complete IQ 包含多個 Partial IQ，可透過 SW API 切換。以預設設定�
 
 3) 在燈箱內放置 Color Checker，選擇欲校正的色溫燈源。
 
-4) 使用 **RealCam Pro** 連線樣機，對著 24 色卡出圖後，點選【Vendor】中的【UVC AIQ】開啟 UvcAIQ 視窗。點選視窗中的【UvcAIQ_Init】，確認提示狀態後點選【確定】，進入 UvcAIQ 操作介面。
+4) 使用 **RealCam Pro** 連線樣機，對著 24 色卡出圖後，點選【Analyze】中的【UVC AIQ】開啟 UvcAIQ 視窗。點選視窗中的【UvcAIQ_Init】，確認提示狀態後點選【確定】，進入 UvcAIQ 操作介面。
 
    |image146|
 
@@ -913,7 +903,7 @@ Complete IQ 包含多個 Partial IQ，可透過 SW API 切換。以預設設定�
 
    |image155|
 
-10) 在 **RealCam Pro** 主畫面上點選【Vendor】中的【ISP Tuning Pro】進入圖像調試視窗，切換至【CCM】頁面，按下【Read】讀取剛才寫入的 CCM 校正數值，再按下【Update】更新至 IQ Table。
+10) 在 **RealCam Pro** 主畫面上點選【Analyze】中的【ISP Tuning Pro】進入圖像調試視窗，切換至【CCM】頁面，按下【Read】讀取剛才寫入的 CCM 校正數值，再按下【Update】更新至 IQ Table。
 
     |image156|
 
@@ -925,7 +915,7 @@ Complete IQ 包含多個 Partial IQ，可透過 SW API 切換。以預設設定�
 
 13) 上述校正流程所產出的 CCM 適用於正常亮度環境。在不同增益條件下，可基於校正結果進一步調整飽和度與色相：
 
-    (1) 點選【Vendor】內的【ISP Tuning Pro】進入圖像調試視窗，點選【Dynamic Control】，關閉【Global Dynamic Control】選項。
+    (1) 點選【Analyze】內的【ISP Tuning Pro】進入圖像調試視窗，點選【Dynamic Control】，關閉【Global Dynamic Control】選項。
 
     (2) 切換至【CCM】頁面，取消勾選 CCM 旁的【Base/Tuned】，此時【CCM】矩陣的數值將與【Final Result】一致。
 
@@ -940,7 +930,7 @@ Complete IQ 包含多個 Partial IQ，可透過 SW API 切換。以預設設定�
 3. 圖像調試步驟
 ---------------
 
-點選 **RealCam Pro** 工具列上的 **Vendor** \\ **ISP Tuning Pro** 可進入圖像調試視窗。主界面如下，可區分為以下幾個區域：
+點選 **RealCam Pro** 工具列上的 **Analyze** \\ **ISP Tuning Pro** 可進入圖像調試視窗。主界面如下，可區分為以下幾個區域：
 
 < 圖像調試視窗的主界面 >
 
@@ -4178,10 +4168,10 @@ IR Mode 切換回 RGB Mode 需同時滿足 **ETGain 條件**\ （參數 4）與 
 
 **開啟步驟**
 
-1. 點選 RealCam Pro 主畫面工具列上的 **Vendor**。
+1. 點選 RealCam Pro 主畫面工具列上的 **Analyze**。
 2. 於下拉式選單中選取 **Reg Set Tool**，即可開啟「暫存器讀寫視窗」。
 
-< RealCam Pro 主畫面 — Vendor 下拉式選單 >
+< RealCam Pro 主畫面 — Analyze 下拉式選單 >
 
 |image244|
 
@@ -6017,18 +6007,18 @@ HDR mode 的 IQ table 在 Linear mode 的基礎上，額外包含以下專屬模
    :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image81.png
 .. |image82| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image82.png
    :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image82.png
-.. |image83| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image83.jpg
-   :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image83.jpg
-.. |image84| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image84.jpg
-   :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image84.jpg
-.. |image85| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image85.jpg
-   :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image85.jpg
-.. |image86| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image86.jpg
-   :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image86.jpg
-.. |image87| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image87.jpg
-   :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image87.jpg
-.. |image88| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image88.jpg
-   :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image88.jpg
+.. |image83| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image83.png
+   :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image83.png
+.. |image84| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image84.png
+   :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image84.png
+.. |image85| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image85.png
+   :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image85.png
+.. |image86| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image86.png
+   :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image86.png
+.. |image87| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image87.png
+   :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image87.png
+.. |image88| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image88.png
+   :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image88.png
 .. |image89| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image89.png
    :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image89.png
 .. |image90| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image90.png
@@ -6039,8 +6029,8 @@ HDR mode 的 IQ table 在 Linear mode 的基礎上，額外包含以下專屬模
    :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image92.png
 .. |image93| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image93.png
    :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image93.png
-.. |image94| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image94.jpg
-   :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image94.jpg
+.. |image94| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image94.png
+   :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image94.png
 .. |image95| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image95.png
    :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image95.png
 .. |image96| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image96.png
@@ -6049,8 +6039,8 @@ HDR mode 的 IQ table 在 Linear mode 的基礎上，額外包含以下專屬模
    :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image97.jpg
 .. |image98| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image98.jpg
    :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image98.jpg
-.. |image99| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image99.jpeg
-   :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image99.jpeg
+.. |image99| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image99.png
+   :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image99.png
 .. |image100| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image100.png
    :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image100.png
 .. |image101| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image101.png
@@ -6111,8 +6101,8 @@ HDR mode 的 IQ table 在 Linear mode 的基礎上，額外包含以下專屬模
    :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image128.png
 .. |image129| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image129.jpeg
    :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image129.jpeg
-.. |image130| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image130.jpeg
-   :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image130.jpeg
+.. |image130| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image130.png
+   :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image130.png
 .. |image131| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image131.png
    :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image131.png
 .. |image132| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image132.png
@@ -6123,8 +6113,8 @@ HDR mode 的 IQ table 在 Linear mode 的基礎上，額外包含以下專屬模
    :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image134.jpeg
 .. |image135| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image135.png
    :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image135.png
-.. |image136| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image136.jpg
-   :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image136.jpg
+.. |image136| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image136.png
+   :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image136.png
 .. |image137| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image137.jpg
    :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image137.jpg
 .. |image138| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image138.jpg
@@ -6143,8 +6133,8 @@ HDR mode 的 IQ table 在 Linear mode 的基礎上，額外包含以下專屬模
    :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image144.jpg
 .. |image145| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image145.jpg
    :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image145.jpg
-.. |image146| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image146.jpg
-   :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image146.jpg
+.. |image146| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image146.png
+   :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image146.png
 .. |image147| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image147.jpg
    :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image147.jpg
 .. |image148| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image148.jpg
@@ -6163,8 +6153,8 @@ HDR mode 的 IQ table 在 Linear mode 的基礎上，額外包含以下專屬模
    :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image154.jpg
 .. |image155| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image155.jpg
    :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image155.jpg
-.. |image156| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image156.jpg
-   :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image156.jpg
+.. |image156| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image156.png
+   :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image156.png
 .. |image157| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image157.jpg
    :target: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image157.jpg
 .. |image158| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image158.jpg
