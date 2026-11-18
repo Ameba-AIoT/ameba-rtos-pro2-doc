@@ -1180,10 +1180,6 @@ AE（Auto Exposure；自動曝光）是 ISP 影像處理流程中的核心功能
 
 |image22|\ |image20|\ |image21|
 
-< AE 工作流程示意圖 >
-
-|image23|
-
 **調校說明**
 
 本模組的相關參數可依據不同的增益條件（Gain）進行獨立設定。
@@ -1529,6 +1525,45 @@ AE target 有兩個機制可動態降低：根據 ETGain 以及根據飽和區�
   ``src_th`` 為 ETGain 的閾值設定，``min`` 與 ``max`` 為該條件下對應的曝光比下限與上限。
 
   |image15|
+
+**調適範例：以 ETGain 限制高亮度場景的曝光比**
+
+ETGain 的計算方式為曝光時間（ms）× 10 × 總增益，數值越小代表場景越亮。因此若要縮小高亮度場景的曝光比，應在表格中新增一組較小的 ``src_th``\ ，並將該組的 ``max`` 設為較小的曝光比。
+
+表格依 ``src_th`` 由小到大分段：``src_th`` 最小的區段對應最亮的場景，``src_th`` 較大的區段對應較暗的場景。以下為對應上圖的兩段式設定範例：高亮度區段將曝光比限制為 2 倍，較暗區段最大允許 16 倍。
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 15 10 10 53
+
+   * - th Index
+     - src_th
+     - min
+     - max
+     - 說明
+   * - 0
+     - 25
+     - 2
+     - 2
+     - 高亮度區段：曝光比固定為 2 倍
+   * - 1
+     - 50
+     - 2
+     - 16
+     - 其餘與較暗場景：曝光比最大 16 倍
+
+決定 ``src_th`` 前，先在高亮度場景下將 AE 頁面的 **TH Based On** 設為 **ETGain**\ ，讀取 **Current** 的 ETGain 值；再取略大於該值的 ``src_th``\ ，避免場景亮度略微變暗即跨出高亮度區段。
+
+設定時須注意：
+
+- 曝光比僅支援 2 的冪次（2、4、8、16、32、64），``min`` 與 ``max`` 須填入支援的值，且 ``min`` 不得大於 ``max``\ 。
+- ``max`` 決定該區段允許的最大曝光比；若要降低高亮度場景的曝光比，調整 ``max`` 即可。``min`` 建議維持在最小值（如 2），避免限制 AE 往較小曝光比收斂。
+- 表格須依 ``src_th`` 由小到大排列。若工具僅能在既有列之後新增列，可先將原本的列改為高亮度區段，再將原本的數值填入新增列。
+
+完成設定後點選【Write】即可寫入設定；點選【Read】即可讀回目前設定並確認。驗證時觀察 **Exposure Ratio Current**\ ：在高亮度場景下，曝光比應被限制在新設定的 ``max`` 以下；將場景調暗後，曝光比應可恢復至較大的上限。
+
+.. note::
+  曝光比主要由 **Brightness Hist Mean Target** 與 **Over Ratio Thd1** ～ **Over Ratio Thd3** 控制，``Dyn Ratio Range By Etgain`` 僅限制允許的收斂區間。若 AE 在高亮度場景下持續嘗試拉大曝光比，建議同時檢查上述參數，而非只依賴此區間限制。
 
 (16) Inc Ctrl：在 HDR AE 收斂過程中，根據當前 Gain 大小決定是否主動拉大曝光比。此機制用於在暗部環境下，優先透過增加曝光比提升長曝的曝光量，而非繼續拉高 Gain，以降低畫面雜訊。
 
@@ -5900,8 +5935,6 @@ HDR mode 的 IQ table 在 Linear mode 的基礎上，額外包含以下專屬模
    :width: 30%
 .. |image22| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image22.png
    :width: 30%
-.. |image23| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image23.png
-   :width: 40%
 .. |image24| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image24.png
    :width: 100%
 .. |image25| image:: ../../_static/user_manual/41_IQ_Tuning_Manual_V2_CHT/image25.png
