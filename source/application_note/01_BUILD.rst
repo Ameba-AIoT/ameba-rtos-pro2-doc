@@ -19,7 +19,7 @@ Step 1: Install the MSYS2 environment
 
 MSYS2 is Linux-style terminal for Windows which enable running linux command on windows
 
-(1) Download ``msys64_v10_3.7z`` from Ameba tool `repo <https://github.com/Ameba-AIoT/ameba-tool-rtos-pro2/releases/download/msys64_v10_3/msys64_v10_3.7z>`_.
+(1) Download ``msys64_v10_3.7z`` from the `Ameba tool repo <https://github.com/Ameba-AIoT/ameba-tool-rtos-pro2/releases/download/msys64_v10_3/msys64_v10_3.7z>`_.
 
 (2) Extract it to a simple location with **no spaces in the path**. For
     example extract it to ``C:\`` and you should have a folder named
@@ -59,7 +59,7 @@ folder should not contain spaces.
 Step 3: Install CMake
 ^^^^^^^^^^^^^^^^^^^^^
 
-(1) Download ``CMake`` installer from the download `page <https://cmake.org/download/>`_ and 
+(1) Download ``CMake`` installer from the `CMake download page <https://cmake.org/download/>`_ and
     run the installer to finish the installation.
 
 (2) By default CMake is installed to ``C:\Program Files\CMake`` and
@@ -101,7 +101,7 @@ Step 4: Add CMake to the MSYS2 PATH
 Step 5: Add toolchain to MSYS2
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-(1) Download the latest ASDK toolchain from the release `page <https://github.com/Ameba-AIoT/ameba-toolchain/releases/download/V10.4.1-ameba-rtos-pro2/asdk-10.4.1-mingw32-newlib-build-3768-x86_64.zip>`_
+(1) Download the latest ASDK toolchain from the `Windows ASDK toolchain release page <https://github.com/Ameba-AIoT/ameba-toolchain/releases/download/V10.4.1-ameba-rtos-pro2/asdk-10.4.1-mingw32-newlib-build-3768-x86_64.zip>`_
     and extract it to the MSYS2 folder. For example, if you extract to ``C:\msys64_v10_3\msys64``,  
     you should have ``C:\msys64_v10_3\msys64\asdk-10.4.1\mingw32\newlib\bin``
 
@@ -145,7 +145,7 @@ Step 6: Build the project
        cd /c/ameba-rtos-pro2/project/realtek_amebapro2_v0_example/GCC-RELEASE
 
 .. note::
-   You can get the SDK by cloning the Github `repo <https://github.com/Ameba-AIoT/ameba-rtos-pro2.git>`_
+   You can get the SDK by cloning the `SDK Github repo <https://github.com/Ameba-AIoT/ameba-rtos-pro2.git>`_
 
 (3) Create a ``build`` folder and enter it:
 
@@ -193,7 +193,7 @@ Verify the installation:
 Step 2: Extract the toolchain
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Download the latest ASDK toolchain from the release `page <https://github.com/Ameba-AIoT/ameba-toolchain/releases/download/V10.4.1-ameba-rtos-pro2/asdk-10.4.1-linux-newlib-build-3768-x86_64.tar.bz2>`_
+Download the latest ASDK toolchain from the `Linux ASDK toolchain release page <https://github.com/Ameba-AIoT/ameba-toolchain/releases/download/V10.4.1-ameba-rtos-pro2/asdk-10.4.1-linux-newlib-build-3768-x86_64.tar.bz2>`_
 and extract it:
 
 .. code-block:: bash
